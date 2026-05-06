@@ -1,8 +1,7 @@
 main{
     width: 100%;
-    background-image: url(kepek/overworld/dirt.png);
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 200px 1fr;
     grid-template-areas: 
     "he he"
     "as na"
@@ -11,6 +10,9 @@ main{
 ;
 }
 
+body{
+    background-image: url(kepek/overworld/dirt.png);
+}
 
 header{
     grid-area: he;
@@ -22,24 +24,41 @@ header img{
 }
 
 nav{
+    margin-top: 20px;
     width: 100%;
     grid-area: na;
     background-color: green;
+    border: 3px solid black;
+    
+}
+
+nav ul{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
-
+    gap: 5px;
+    list-style: none;
+    
+    
 }
 
 nav a{
-    
+    text-decoration: none;
+    color: white;
 }
 
 article{
     grid-area: ar;
+    background-image: url(kepek/bright_stone.png);
+    margin-left:  20px;
+    border: 3px solid black;
 }
 
 aside{
     grid-area: as;
+    background-image: url(kepek/bright_stone.png);
+    border: 3px solid black;
+    margin-top: 20px;
+    margin-right: 20px;
 }
 
 footer{
