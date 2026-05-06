@@ -1,0 +1,47 @@
+main{
+    width: 100%;
+    background-image: url(kepek/overworld/dirt.png);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: 
+    "he he"
+    "as na"
+    "as ar"
+    "as fo"
+;
+}
+
+
+header{
+    grid-area: he;
+    text-align: center;
+}
+
+header img{
+    width: 25%;
+}
+
+nav{
+    width: 100%;
+    grid-area: na;
+    background-color: green;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+
+}
+
+nav a{
+    
+}
+
+article{
+    grid-area: ar;
+}
+
+aside{
+    grid-area: as;
+}
+
+footer{
+    grid-area: fo;
+}
