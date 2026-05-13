@@ -10,6 +10,11 @@ main{
 ;
 }
 
+@font-face {
+    font-family: 'Minecraft';
+    src: url('./fonts/MinecraftRegular-Bmg3.otf') format('opentype');
+}
+
 body{
     background-image: url(kepek/overworld/dirt.png);
 }
@@ -23,22 +28,30 @@ header img{
     width: 25%;
 }
 
+h1{
+    font-weight: bolder;
+}
+
+h2{
+    font-weight: bold;
+}
+
 nav{
     margin-top: 20px;
     width: 100%;
     grid-area: na;
     background-color: green;
     border: 3px solid black;
+    box-shadow: 12px 6px 15px 0px black;
+    font-family: 'Minecraft', sans-serif;
+    font-size: larger;
     
 }
 
 nav ul{
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr;
-    gap: 5px;
+    grid-template-columns: 140px 140px 140px 1fr;
     list-style: none;
-    
-    
 }
 
 nav a{
@@ -46,11 +59,27 @@ nav a{
     color: white;
 }
 
+
+#more{
+   text-align: right;
+}
+
+#more a{
+    margin-right: 15px;
+}
+
 article{
     grid-area: ar;
     background-image: url(kepek/bright_stone.png);
+    margin-top: 20px;
     margin-left:  20px;
     border: 3px solid black;
+    padding-left: 10px;
+}
+
+#text{
+    display: grid;
+    grid-template-columns: 600px 1fr;
 }
 
 aside{
@@ -59,6 +88,28 @@ aside{
     border: 3px solid black;
     margin-top: 20px;
     margin-right: 20px;
+    box-shadow: 12px 24px 15px 0px black;
+    
+}
+
+aside h1{
+    margin-left: 5px;
+    
+   
+}
+
+aside ul{
+    list-style: none;
+    padding: 5px;
+}
+
+aside li{
+    margin-bottom: 8%;
+}
+aside a{
+    text-decoration: none;
+    background-color: gray;
+    font-size: large;
 }
 
 footer{
