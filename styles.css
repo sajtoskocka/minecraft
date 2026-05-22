@@ -65,22 +65,43 @@ nav a{
 }
 
 #more a{
-    margin-right: 15px;
+    margin-right: 60px;
 }
 
 article{
     grid-area: ar;
     background-image: url(kepek/bright_stone.png);
     margin-top: 20px;
-    margin-left:  20px;
+    margin-left:  25px;
     border: 3px solid black;
     padding-left: 10px;
+    max-width: 95%;
 }
 
-#text{
+#kep_szoveg{
     display: grid;
-    grid-template-columns: 600px 1fr;
+    grid-template-columns: 1fr 1fr;
+    gap: 4vw;
 }
+
+#kep_szoveg img{
+    max-width: 100%;
+}
+
+article p{
+    font-size: larger;
+    
+}
+
+#overworld_grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+#overworld_grid img{
+    width: 8%;
+}
+
 
 aside{
     grid-area: as;
@@ -114,4 +135,53 @@ aside a{
 
 footer{
     grid-area: fo;
+    background-image: url(kepek/bright_stone.png);
+    margin-top: 20px;
+    margin-right: 20px;
+    border: 3px solid black;
+}
+
+@media screen and (max-width: 800px) {
+    main{
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+        "he"
+        "na"
+        "as"
+        "ar"
+        "fo"
+        
+        ;
+    }
+
+    aside{
+        margin-bottom: 15px;
+        margin-right: 10px;
+        box-shadow: none;
+    }
+
+   aside ul{
+    margin-top: 0;
+    margin-right: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    margin-bottom: 15px;
+   }
+
+   aside h1{
+    text-align: center;
+   }
+
+   article{
+    margin: 0;
+    box-shadow: none
+   }
+
+   aside li{
+    margin-bottom: 0;
+}
+
+
+    
 }
